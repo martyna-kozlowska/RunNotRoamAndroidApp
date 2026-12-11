@@ -10,9 +10,19 @@ data class Run(
 )
 
 
+
 fun Run.calculatePaceSecondsPerKm(): Double {
+    require(distanceKm > 0) {
+        "Distance must be greater than zero"
+    }
+
+    require(durationSeconds > 0) {
+        "Duration must be greater than zero"
+    }
+
     return durationSeconds.toDouble() / distanceKm
 }
+
 
 
 fun Run.calculateFormattedPace(): String {
