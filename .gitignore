@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Build folders in all modules
+**/build/
+
+# Kotlin cache
+.kotlin/
