@@ -1,3 +1,33 @@
-# Default ignored files
-/shelf/
-/workspace.xml
+# Gradle
+.gradle/
+**/build/
+
+# Android Studio - pliki lokalne
+local.properties
+.idea/caches/
+.idea/libraries/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/deploymentTargetSelector.xml
+.idea/gradle.xml
+
+# Pliki kompilacji Android NDK
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Pliki tymczasowe
+*.iml
+captures/
+
+# Wszystkie foldery kompilacji we wszystkich modułach
+**/build/
+
+# Cache Kotlin
+.kotlin/
